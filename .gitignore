@@ -1,4 +1,4 @@
-# Python
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
@@ -10,6 +10,24 @@ ENV/
 .venv/
 .env
 myenv/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 
 # IDE
 .vscode/
@@ -27,13 +45,23 @@ myenv/
 ehthumbs.db
 Thumbs.db
 
-# Data files
-*.csv
-*.json
-*.xlsx
-*.xls
-data/
-results/
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
 
-# Logs
+# Project specific output
+output/
+logs/
 *.log
+
+# Data files (keep structure files like requirements.txt)
+data/*.csv
+data/*.json
+data/*.xlsx
+data/*.xls
+!data/.gitkeep
+
+# Playwright browsers
+playwright-*
